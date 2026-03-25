@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Thư mục sinh ra do PyInstaller (Đóng gói exe)
+build/
+dist/
+*.spec
+
+# Môi trường ảo (Nếu bạn có dùng)
+venv/
+env/
+.env
+
+# File dữ liệu cá nhân (Để tránh lộ IP nội bộ của công ty lên mạng)
+*.xlsx
+!template_ip.xlsx
+
+# Các file cấu hình VS Code
+.vscode/
