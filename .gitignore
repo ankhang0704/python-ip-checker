@@ -14,7 +14,6 @@ env/
 .env
 
 # File dữ liệu cá nhân (Để tránh lộ IP nội bộ của công ty lên mạng)
-*.xlsx
 !template_ip.xlsx
 
 # Các file cấu hình VS Code
